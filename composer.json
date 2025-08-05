@@ -1,5 +1,5 @@
 {
-    "name": "slps970093/graph-sdk",
+    "name": "slps970093/facebook-graph-sdk",
     "description": "Facebook SDK for PHP compatible with PHP8",
     "keywords": ["facebook", "sdk"],
     "type": "library",
